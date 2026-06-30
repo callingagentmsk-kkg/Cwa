@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+  <meta name="description" content="CWA SCIENCE CLASSES - Concept with Abhishek. Bihar Board Class 9 to 12 Physics, Chemistry & Maths coaching by Abhishek Garg Sir. Video Classes, PDF Notes, Weekly Test Results." />
+  <title>CWA SCIENCE CLASSES | Concept with Abhishek</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="loader-cube">
+      <div class="cube-face front"></div>
+      <div class="cube-face back"></div>
+      <div class="cube-face right"></div>
+      <div class="cube-face left"></div>
+      <div class="cube-face top"></div>
+      <div class="cube-face bottom"></div>
+    </div>
+    <p class="loader-text">CWA SCIENCE CLASSES</p>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="logo-badge">CWA</div>
+        <div class="logo-words">
+          <span class="logo-main">CWA SCIENCE</span>
+          <span class="logo-sub">Concept with Abhishek</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Sir</a>
+        <a href="#batches" class="nav-link">Batches</a>
+        <a href="#result" class="nav-link">Test Result</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO with 3D animated background ===== -->
+  <section id="home" class="hero">
+    <canvas id="bg3d"></canvas>
+
+    <div class="hero-inner">
+      <div class="hero-3d-logo">
+        <h1 class="hero-title gradient-anim">CWA SCIENCE CLASSES</h1>
+        <p class="hero-tag">Concept with Abhishek</p>
+      </div>
+
+      <p class="hero-desc">
+        Bihar Board <strong>Class 9 to 12</strong> &mdash; Physics • Chemistry • Maths
+      </p>
+      <p class="hero-line color-anim">Padhega Bihar, Toh Badhega Bihar! 🚀</p>
+
+      <div class="hero-btns">
+        <a href="#batches" class="btn btn-primary"><i class="fas fa-play-circle"></i> View Batches</a>
+        <a href="#result" class="btn btn-ghost"><i class="fas fa-poll"></i> Check Result</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><span class="num" data-target="500">0</span><small>Happy Students</small></div>
+        <div class="stat"><span class="num" data-target="4">0</span><small>Classes (9-12)</small></div>
+        <div class="stat"><span class="num" data-target="3">0</span><small>Subjects PCM</small></div>
+        <div class="stat"><span class="num" data-target="100">0</span><small>% Concept Clarity</small></div>
+      </div>
+    </div>
+
+    <div class="scroll-down"><span></span></div>
+  </section>
+
+  <!-- ===== NOTICE MARQUEE ===== -->
+  <div class="notice-bar">
+    <div class="notice-label"><i class="fas fa-bullhorn"></i> NOTICE</div>
+    <div class="notice-track">
+      <div class="notice-content" id="noticeContent">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT SIR ===== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-title reveal">About <span>Abhishek Garg Sir</span></h2>
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <div class="photo-ring">
+            <div class="photo-inner">
+              <i class="fas fa-chalkboard-teacher"></i>
+            </div>
+          </div>
+          <div class="photo-name">Abhishek Garg</div>
+          <div class="photo-role">PCM Faculty &amp; Founder</div>
+        </div>
+        <div class="about-text reveal">
+          <h3 class="color-anim">Ek hi Teacher, Sabse Best!</h3>
+          <p>
+            <strong>Abhishek Garg Sir</strong> CWA SCIENCE CLASSES ke founder hain aur
+            khud <strong>Physics, Chemistry aur Maths (PCM)</strong> padhate hain.
+            Unka concept-based teaching style Bihar Board Class 9 se 12 tak ke
+            students ke liye perfect hai.
+          </p>
+          <ul class="about-points">
+            <li><i class="fas fa-check-circle"></i> Concept-clearing & doubt-solving classes</li>
+            <li><i class="fas fa-check-circle"></i> Recorded Video Classes har batch ke andar</li>
+            <li><i class="fas fa-check-circle"></i> Downloadable PDF Notes har topic ke liye</li>
+            <li><i class="fas fa-check-circle"></i> Weekly Test aur online Result system</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary"><i class="fas fa-phone"></i> Admission Lein</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BATCHES ===== -->
+  <section id="batches" class="section batches">
+    <div class="container">
+      <h2 class="section-title reveal">Our <span>Batches</span></h2>
+      <p class="section-sub reveal">Har batch ke andar <strong>Video Classes</strong> aur <strong>PDF Notes</strong> uplabdh hain.</p>
+
+      <div class="batch-grid" id="batchGrid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BATCH DETAIL MODAL ===== -->
+  <div class="modal" id="batchModal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+      <h3 class="modal-title" id="modalTitle">Batch</h3>
+
+      <div class="modal-tabs">
+        <button class="tab-btn active" data-tab="video"><i class="fas fa-video"></i> Video Classes</button>
+        <button class="tab-btn" data-tab="pdf"><i class="fas fa-file-pdf"></i> PDF Notes</button>
+      </div>
+
+      <div class="tab-pane active" id="tab-video"></div>
+      <div class="tab-pane" id="tab-pdf"></div>
+    </div>
+  </div>
+
+  <!-- ===== TEST RESULT ===== -->
+  <section id="result" class="section result">
+    <div class="container">
+      <h2 class="section-title reveal">Weekly Test <span>Result</span></h2>
+      <p class="section-sub reveal">Apni <strong>Class</strong> aur <strong>Mobile Number</strong> bharein aur Result dekhein.</p>
+
+      <div class="result-card reveal">
+        <form id="resultForm" class="result-form">
+          <div class="field">
+            <label>Select Class</label>
+            <select id="rClass" required>
+              <option value="">-- Choose Class --</option>
+              <option value="9">Class 9 (PCM)</option>
+              <option value="10">Class 10 (PCM)</option>
+              <option value="11">Class 11 (PCM)</option>
+              <option value="12">Class 12 (PCM)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Mobile Number</label>
+            <input type="tel" id="rMobile" placeholder="10-digit mobile number" maxlength="10" required />
+          </div>
+          <button type="submit" class="btn btn-primary full"><i class="fas fa-search"></i> Show Result</button>
+        </form>
+
+        <div class="result-output" id="resultOutput"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT + MAP ===== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title reveal">Visit <span>Our Center</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Address</h4>
+              <p>Godavari Complex, Patel High School,<br/>Maheshkhunt, Bihar</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-headset"></i>
+            <div>
+              <h4>Admission Helpline (24/7)</h4>
+              <p><a href="tel:+916207434940">+91 6207434940</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-user-tie"></i>
+            <div>
+              <h4>Faculty</h4>
+              <p>Abhishek Garg Sir (PCM)</p>
+            </div>
+          </div>
+          <a href="https://wa.me/916207434940" target="_blank" class="btn btn-primary full"><i class="fab fa-whatsapp"></i> WhatsApp Now</a>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe
+            title="CWA Science Classes Location"
+            src="https://www.google.com/maps?q=Maheshkhunt,Bihar&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-logo gradient-anim">CWA SCIENCE CLASSES</h3>
+        <p class="footer-cwa">Concept with Abhishek</p>
+        <p class="footer-about">Bihar Board Class 9-12 ke liye best PCM coaching. Video Classes, PDF Notes aur Weekly Test Result — sab kuch ek hi jagah.</p>
+        <div class="social-icons">
+          <a href="https://youtube.com" target="_blank" aria-label="YouTube" class="soc yt"><i class="fab fa-youtube"></i></a>
+          <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="soc fb"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/916207434940" target="_blank" aria-label="WhatsApp" class="soc wa"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="soc ig"><i class="fab fa-instagram"></i></a>
+          <a href="https://t.me/" target="_blank" aria-label="Telegram" class="soc tg"><i class="fab fa-telegram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Sir</a></li>
+          <li><a href="#batches">Batches</a></li>
+          <li><a href="#result">Test Result</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Classes</h4>
+        <ul>
+          <li><a href="#batches">Class 9 PCM</a></li>
+          <li><a href="#batches">Class 10 PCM</a></li>
+          <li><a href="#batches">Class 11 PCM</a></li>
+          <li><a href="#batches">Class 12 PCM</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>📞 Admission Helpline (24/7)</h4>
+        <p class="footer-phone"><a href="tel:+916207434940">+91 6207434940</a></p>
+        <h4 style="margin-top:14px">Address</h4>
+        <p>Godavari Complex, Patel High School, Maheshkhunt, Bihar</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> CWA SCIENCE CLASSES — Concept with Abhishek. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/916207434940" target="_blank" class="float-wa" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Three.js for 3D background -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
